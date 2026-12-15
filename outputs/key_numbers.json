@@ -1,0 +1,59 @@
+{
+ "checks": {
+  "cells_checked": 210,
+  "cells_monotone": 210,
+  "adjacent_pairs_equal": 1,
+  "cells_with_negative_difference": 0
+ },
+ "totals": {
+  "2004": 655,
+  "2008": 718,
+  "2018": 1590,
+  "2021": 1656,
+  "2022": 1604,
+  "2023": 1558,
+  "2024": 1468
+ },
+ "expected_2023_constant_2008": 944,
+ "share_reproduced_2008": 26.9,
+ "share_reproduced_by_sex": {
+  "F": 20.8,
+  "M": 32.1
+ },
+ "pop75_growth_pct": {
+  "F": 19.8,
+  "M": 46.6
+ },
+ "start_year_share_range": [
+  26.9,
+  31.3
+ ],
+ "intervals_2018_2023": {
+  "2018": {
+   "lt1": 881,
+   "1to2": 293,
+   "2to5": 416,
+   "total5": 1590
+  },
+  "2023": {
+   "lt1": 849,
+   "1to2": 295,
+   "2to5": 414,
+   "total5": 1558
+  }
+ },
+ "release_abs_change": {
+  "release_2025_11": 793,
+  "release_2026_10": 840
+ },
+ "releases": {
+  "release_2025_11": {
+   "y2008": 824,
+   "y2023": 1617
+  },
+  "release_2026_10": {
+   "y2008": 718,
+   "y2023": 1558
+  }
+ }
+}
