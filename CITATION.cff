@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Five-year prevalence of malignant CNS tumours in older adults in Germany, 2008–2023: data and code"
+type: software
+authors:
+  - family-names: "Lawson McLean"
+    given-names: "Aaron"
+    orcid: "https://orcid.org/0000-0001-5528-6905"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: "Kahr"
+    given-names: "Julian"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: "Senft"
+    given-names: "Christian"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/rnmcln/zfkd-cns-prevalence-75plus"
+keywords: [cancer registry, prevalence, central nervous system neoplasms, Germany, aged]
