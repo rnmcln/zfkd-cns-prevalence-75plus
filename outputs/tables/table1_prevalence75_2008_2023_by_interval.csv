@@ -1,0 +1,16 @@
+sex,interval,y2008,y2023,change,share_of_increase_pct
+F,lt1,310,394,84,21.8
+F,1to2,70,165,95,24.7
+F,2to5,24,230,206,53.5
+F,total5,404,789,385,100.0
+F,expected_total_constant_2008_rate,404,484,80,20.8
+M,lt1,252,455,203,44.6
+M,1to2,44,130,86,18.9
+M,2to5,18,184,166,36.5
+M,total5,314,769,455,100.0
+M,expected_total_constant_2008_rate,314,460,146,32.1
+Both,lt1,562,849,287,34.2
+Both,1to2,114,295,181,21.5
+Both,2to5,42,414,372,44.3
+Both,total5,718,1558,840,100.0
+Both,expected_total_constant_2008_rate,718,944,226,26.9
