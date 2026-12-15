@@ -6,7 +6,7 @@ The analysis uses published aggregate estimates from the German Centre for Cance
 
 - divides the five-year prevalence of ICD-10 C70–C72 at ages 75 years and over into counts diagnosed <1, 1 to <2 and 2 to <5 years earlier, by differencing the published one-, two- and five-year counts;
 - compares the 2008–2023 increase with that expected from population growth at constant rates;
-- compares two ZfKD releases (19 November 2025 and 6 October 2026) in all published age groups;
+- compares two ZfKD releases (19 November 2025 and 6 October 2026) in all published age groups, for prevalence and for the published incidence rates and period survival;
 - reconstructs prevalence from published incidence and period survival as a supplementary analysis.
 
 ## Contents
@@ -14,10 +14,10 @@ The analysis uses published aggregate estimates from the German Centre for Cance
 | Path | Content |
 |---|---|
 | `analysis/prevalence75_analysis.py` | Complete analysis; writes every table and figure |
-| `inputs/zfkd_release_2026-10/` | ZfKD query results, release of 6 October 2026, accessed 15 December 2026: prevalence (1, 2, 3, 5 years), incident cases, absolute and relative period survival |
-| `inputs/zfkd_release_2025-11/` | ZfKD CSV export and metadata, release of 19 November 2025 (five-, ten- and fifteen-year prevalence, all age groups). This release is no longer available from the ZfKD query interface. |
+| `inputs/zfkd_release_2026-10/` | ZfKD query results, release of 6 October 2026, accessed 15 December 2026: prevalence (1, 2, 3, 5 years), incident cases, absolute and relative period survival; `incidence_crude_rate_5y_bands_export/`: CSV export of crude incidence rates by five-year age band, retrieved 16 December 2026 |
+| `inputs/zfkd_release_2025-11/` | ZfKD CSV exports and metadata, release of 19 November 2025: five-, ten- and fifteen-year prevalence for all age groups (`exportCSV/`), crude incidence rates by five-year age band (`exportCSV-ExportF*`) and period absolute survival by sex (`exportCSV-ExportC-*`). This release is no longer available from the ZfKD query interface. |
 | `inputs/eurostat/` | Eurostat `demo_pjangroup`, Germany, population on 1 January 2004–2025 |
-| `outputs/tables/` | Tables 1 and 2, Supplementary Tables S1–S6 (CSV) |
+| `outputs/tables/` | Tables 1 and 2, Supplementary Tables S1–S7 (CSV) |
 | `outputs/figures/` | Figure 1, Supplementary Figures S1 and S2 (PNG, 600 dpi) |
 | `outputs/key_numbers.json` | Values quoted in the text |
 
