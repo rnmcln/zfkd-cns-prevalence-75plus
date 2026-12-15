@@ -154,6 +154,45 @@ TS6.to_csv(TAB / "tableS6_release_comparison_all_ages.csv", index=False)
 T2 = pd.concat([TS6[TS6.sex == "Both"], TS6[(TS6.sex == "F") & (TS6.age == "65-74")]], ignore_index=True)
 T2.to_csv(TAB / "table2_release_comparison_2008_2023.csv", index=False)
 
+# Table S7: the same two releases compared for the published inputs (incidence rates, period survival)
+def read_release_rates(path, layout):
+    d = pd.read_csv(path, sep=";", header=None, skiprows=1, dtype=str, encoding="utf-8-sig")
+    out = []
+    for _, r in d.iterrows():
+        f, m = (r[2], r[3]) if layout == "old" else (r[3], r[4])
+        for sx, v in (("F", f), ("M", m)):
+            out.append(dict(year=int(r[0]), band=r[1].replace(" ", ""), sex=sx, rate=num(v)))
+    return pd.DataFrame(out)
+OLD_INC = pd.concat([read_release_rates(IN / "zfkd_release_2025-11" / f"exportCSV-ExportF{b}" / "Krebsdaten.csv", "old")
+                     for b in ["55-64", "65-74", "75plus"]], ignore_index=True)
+NEW_INC = read_release_rates(Z / "incidence_crude_rate_5y_bands_export" / "Krebsdaten.csv", "new")
+INC_REL = OLD_INC.merge(NEW_INC, on=["year", "band", "sex"], suffixes=("_nov2025", "_oct2026"))
+INC_REL["revision_pct"] = (INC_REL.rate_oct2026 / INC_REL.rate_nov2025 - 1) * 100
+s7a = []
+for (band, sx), g in INC_REL.groupby(["band", "sex"], sort=False):
+    for lab, (y0, y1) in {"2004-2008": (2004, 2008), "2019-2023": (2019, 2023)}.items():
+        h = g[g.year.between(y0, y1)]
+        s7a.append(dict(band=band, sex=sx, diagnosis_years=lab, rate_nov2025_mean=round(h.rate_nov2025.mean(), 2),
+                        rate_oct2026_mean=round(h.rate_oct2026.mean(), 2),
+                        revision_of_mean_rate_pct=round((h.rate_oct2026.mean() / h.rate_nov2025.mean() - 1) * 100, 1),
+                        revision_min_pct=round(h.revision_pct.min(), 1), revision_max_pct=round(h.revision_pct.max(), 1)))
+pd.DataFrame(s7a).to_csv(TAB / "tableS7a_release_comparison_incidence_rates.csv", index=False)
+OLD_SURV = []
+for sx, f in (("F", "exportCSV-ExportC-weiblich-absoluterate"), ("M", "exportCSV-ExportC-maennlich-absoluterate")):
+    d = pd.read_csv(IN / "zfkd_release_2025-11" / f / "Krebsdaten.csv", sep=";", header=None, skiprows=1, dtype=str, encoding="utf-8-sig")
+    for _, r in d.iterrows():
+        for h in range(1, 6):
+            OLD_SURV.append(dict(sex=sx, period=r[0], age=r[1].replace(" und älter", "+").replace(" ", ""), h=h, S_nov2025=num(r[1 + h])))
+SURV = pd.DataFrame(OLD_SURV).merge(SA.rename(columns={"S": "S_oct2026"}).assign(S_oct2026=lambda x: x.S_oct2026 * 100),
+                                    on=["sex", "period", "age", "h"])
+SURV["diff_pp"] = SURV.S_oct2026 - SURV.S_nov2025
+s7b = []
+for (age, sx), g in SURV[SURV.age.isin(["55-64", "65-74", "75+"])].groupby(["age", "sex"], sort=False):
+    s7b.append(dict(age=age, sex=sx, periods=f"{g.period.min()} to {g.period.max()}", n_values=len(g),
+                    n_unchanged=int((g.diff_pp.abs() < 0.5).sum()), max_abs_diff_pp=round(g.diff_pp.abs().max(), 1),
+                    max_abs_diff_pp_2007_2016=round(g[g.period <= "2015-2016"].diff_pp.abs().max(), 1)))
+pd.DataFrame(s7b).to_csv(TAB / "tableS7b_release_comparison_period_survival.csv", index=False)
+
 # ------------------------------------------------------------------ 5. reconstruction from published incidence and survival (supplement)
 PER = ["2007-2008", "2009-2010", "2011-2012", "2013-2014", "2015-2016", "2017-2018", "2019-2020", "2021-2022", "2023-2024"]
 def period_of(t):
