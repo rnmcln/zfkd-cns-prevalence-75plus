@@ -1,0 +1,128 @@
+Source: ZfKD Datenbankabfrage, Ueberleben, Absolute Rate in Prozent in Deutschland; Zentrales Nervensystem (C70-C72); Letzte Aktualisierung 06.10.2026; Abrufdatum 15.12.2026
+Columns: age;sex;period;S1;S2;S3;S4;S5
+15 - 44 weiblich 2007-2008 91 79 71 67 59
+15 - 44 weiblich 2009-2010 91 84 74 66 62
+15 - 44 weiblich 2011-2012 87 75 69 64 58
+15 - 44 weiblich 2013-2014 91 82 74 70 66
+15 - 44 weiblich 2015-2016 92 87 84 80 76
+15 - 44 weiblich 2017-2018 94 84 76 70 67
+15 - 44 weiblich 2019-2020 90 84 78 77 75
+15 - 44 weiblich 2021-2022 89 80 76 71 69
+15 - 44 weiblich 2023-2024 93 88 83 82 79
+15 - 44 männlich 2007-2008 85 75 67 63 59
+15 - 44 männlich 2009-2010 91 80 72 66 62
+15 - 44 männlich 2011-2012 92 79 70 66 62
+15 - 44 männlich 2013-2014 90 77 69 62 57
+15 - 44 männlich 2015-2016 90 77 68 64 62
+15 - 44 männlich 2017-2018 95 84 74 69 66
+15 - 44 männlich 2019-2020 88 73 67 64 60
+15 - 44 männlich 2021-2022 90 74 68 65 60
+15 - 44 männlich 2023-2024 87 77 73 71 67
+45 - 54 weiblich 2007-2008 81 56 45 39 38
+45 - 54 weiblich 2009-2010 80 59 50 47 42
+45 - 54 weiblich 2011-2012 74 52 43 38 35
+45 - 54 weiblich 2013-2014 76 57 45 39 37
+45 - 54 weiblich 2015-2016 80 57 50 45 42
+45 - 54 weiblich 2017-2018 71 49 42 40 36
+45 - 54 weiblich 2019-2020 74 48 38 34 32
+45 - 54 weiblich 2021-2022 78 53 45 39 36
+45 - 54 weiblich 2023-2024 72 40 37 34 27
+45 - 54 männlich 2007-2008 74 49 39 35 33
+45 - 54 männlich 2009-2010 67 41 36 30 27
+45 - 54 männlich 2011-2012 72 46 34 28 25
+45 - 54 männlich 2013-2014 69 47 38 34 32
+45 - 54 männlich 2015-2016 74 50 36 31 26
+45 - 54 männlich 2017-2018 75 40 33 28 25
+45 - 54 männlich 2019-2020 72 45 32 29 27
+45 - 54 männlich 2021-2022 72 46 36 31 28
+45 - 54 männlich 2023-2024 68 45 36 29 25
+55 - 64 weiblich 2007-2008 59 39 24 22 21
+55 - 64 weiblich 2009-2010 66 34 24 19 16
+55 - 64 weiblich 2011-2012 58 35 27 22 18
+55 - 64 weiblich 2013-2014 60 34 25 21 19
+55 - 64 weiblich 2015-2016 61 34 27 24 22
+55 - 64 weiblich 2017-2018 59 36 24 23 21
+55 - 64 weiblich 2019-2020 63 35 26 22 20
+55 - 64 weiblich 2021-2022 60 34 23 17 15
+55 - 64 weiblich 2023-2024 62 37 27 21 19
+55 - 64 männlich 2007-2008 55 25 17 15 13
+55 - 64 männlich 2009-2010 48 24 16 13 10
+55 - 64 männlich 2011-2012 61 32 23 20 18
+55 - 64 männlich 2013-2014 56 29 21 17 14
+55 - 64 männlich 2015-2016 57 29 18 15 12
+55 - 64 männlich 2017-2018 63 32 22 18 16
+55 - 64 männlich 2019-2020 63 36 27 22 20
+55 - 64 männlich 2021-2022 54 29 20 16 13
+55 - 64 männlich 2023-2024 59 29 22 18 16
+65 - 74 weiblich 2007-2008 40 20 17 15 15
+65 - 74 weiblich 2009-2010 41 22 18 15 14
+65 - 74 weiblich 2011-2012 37 20 15 12 10
+65 - 74 weiblich 2013-2014 39 21 14 12 10
+65 - 74 weiblich 2015-2016 43 23 17 13 10
+65 - 74 weiblich 2017-2018 46 27 20 16 14
+65 - 74 weiblich 2019-2020 41 23 16 13 11
+65 - 74 weiblich 2021-2022 46 25 17 14 13
+65 - 74 weiblich 2023-2024 46 22 13 9 7
+65 - 74 männlich 2007-2008 37 17 11 8 8
+65 - 74 männlich 2009-2010 39 14 10 9 8
+65 - 74 männlich 2011-2012 41 19 13 9 8
+65 - 74 männlich 2013-2014 40 19 12 10 9
+65 - 74 männlich 2015-2016 43 20 11 9 8
+65 - 74 männlich 2017-2018 42 17 12 9 9
+65 - 74 männlich 2019-2020 41 21 13 10 9
+65 - 74 männlich 2021-2022 45 19 13 9 8
+65 - 74 männlich 2023-2024 37 17 10 6 5
+75 und älter weiblich 2007-2008 15 9 4 4 3
+75 und älter weiblich 2009-2010 17 9 6 6 5
+75 und älter weiblich 2011-2012 17 10 7 7 6
+75 und älter weiblich 2013-2014 22 10 6 5 4
+75 und älter weiblich 2015-2016 23 11 6 5 4
+75 und älter weiblich 2017-2018 17 9 7 5 5
+75 und älter weiblich 2019-2020 20 7 4 3 3
+75 und älter weiblich 2021-2022 20 11 8 7 4
+75 und älter weiblich 2023-2024 19 9 6 6 5
+75 und älter männlich 2007-2008 19 11 8 7 6
+75 und älter männlich 2009-2010 19 8 6 4 4
+75 und älter männlich 2011-2012 17 6 5 5 5
+75 und älter männlich 2013-2014 19 10 6 5 4
+75 und älter männlich 2015-2016 28 12 7 5 4
+75 und älter männlich 2017-2018 23 10 6 6 5
+75 und älter männlich 2019-2020 23 11 7 6 6
+75 und älter männlich 2021-2022 20 7 5 4 3
+75 und älter männlich 2023-2024 23 10 6 4 3
+Rohe Rate - 15 und Älter weiblich 2007-2008 54 37 30 27 25
+Rohe Rate - 15 und Älter weiblich 2009-2010 55 38 31 27 25
+Rohe Rate - 15 und Älter weiblich 2011-2012 52 35 29 26 23
+Rohe Rate - 15 und Älter weiblich 2013-2014 53 37 29 26 23
+Rohe Rate - 15 und Älter weiblich 2015-2016 53 36 31 27 25
+Rohe Rate - 15 und Älter weiblich 2017-2018 51 36 28 26 24
+Rohe Rate - 15 und Älter weiblich 2019-2020 52 34 27 24 23
+Rohe Rate - 15 und Älter weiblich 2021-2022 52 34 28 24 22
+Rohe Rate - 15 und Älter weiblich 2023-2024 52 32 26 23 21
+Rohe Rate - 15 und Älter männlich 2007-2008 54 34 27 24 22
+Rohe Rate - 15 und Älter männlich 2009-2010 53 33 27 23 21
+Rohe Rate - 15 und Älter männlich 2011-2012 55 35 28 24 23
+Rohe Rate - 15 und Älter männlich 2013-2014 52 33 26 23 20
+Rohe Rate - 15 und Älter männlich 2015-2016 56 35 25 22 20
+Rohe Rate - 15 und Älter männlich 2017-2018 55 32 25 22 20
+Rohe Rate - 15 und Älter männlich 2019-2020 53 34 26 23 22
+Rohe Rate - 15 und Älter männlich 2021-2022 52 30 24 20 18
+Rohe Rate - 15 und Älter männlich 2023-2024 50 30 24 20 18
+Altersstandardisiert - 15 und Älter weiblich 2007-2008 62 45 37 34 31
+Altersstandardisiert - 15 und Älter weiblich 2009-2010 63 46 38 34 31
+Altersstandardisiert - 15 und Älter weiblich 2011-2012 59 42 36 32 29
+Altersstandardisiert - 15 und Älter weiblich 2013-2014 61 45 36 33 30
+Altersstandardisiert - 15 und Älter weiblich 2015-2016 62 45 40 36 34
+Altersstandardisiert - 15 und Älter weiblich 2017-2018 61 45 36 34 31
+Altersstandardisiert - 15 und Älter weiblich 2019-2020 61 44 37 34 32
+Altersstandardisiert - 15 und Älter weiblich 2021-2022 62 44 37 33 31
+Altersstandardisiert - 15 und Älter weiblich 2023-2024 62 43 37 34 31
+Altersstandardisiert - 15 und Älter männlich 2007-2008 57 38 31 28 26
+Altersstandardisiert - 15 und Älter männlich 2009-2010 57 38 32 28 25
+Altersstandardisiert - 15 und Älter männlich 2011-2012 59 39 32 29 27
+Altersstandardisiert - 15 und Älter männlich 2013-2014 56 38 31 27 25
+Altersstandardisiert - 15 und Älter männlich 2015-2016 61 41 31 27 25
+Altersstandardisiert - 15 und Älter männlich 2017-2018 61 39 32 29 26
+Altersstandardisiert - 15 und Älter männlich 2019-2020 60 41 33 30 28
+Altersstandardisiert - 15 und Älter männlich 2021-2022 59 38 31 28 25
+Altersstandardisiert - 15 und Älter männlich 2023-2024 58 39 33 29 27
